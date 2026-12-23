@@ -157,7 +157,7 @@ PAYLOAD_SKIP_DATED = re.compile(r"\.\d{8}\.[A-Za-z0-9]+$")
 # comments.
 KNOWN_UNSHIPPED = ["Code", "Bin", "CBDBSetUpCode", "CBDBSetUpTemplate",
                    "cbdb.exe", "CBDBsetup.exe", "*.ico", "*.lnk", "*.txt", "*.docx",
-                   "Revision Documentation"]
+                   "Revision Documentation", "Preparing the SQLite database*.pdf"]
 
 # Where the favicon shipped in the payload comes from. By default it is taken
 # from the upstream archive, which is the thing the CBDB project actually
